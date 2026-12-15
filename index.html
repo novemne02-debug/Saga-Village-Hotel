@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kalender Konten & Tracking Branding Saga Village</title>
+<meta name="claude:search" content="Content planner untuk Instagram dan TikTok Saga Village. Berisi kalender bulanan, tabel jadwal post dan live, penanda hari penting, serta halaman tracking personal branding dengan SMART method. Ada juga laporan insight Instagram, TikTok, dan live TikTok dengan hitungan engagement, awareness, dan conversion per minggu, bulan, dan tahun. Bisa diketik dan diwarnai sendiri.">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#FAF7F2;--sf:#fff;--ink:#2B2A28;--mu:#8A857C;--ln:#E8E2D6;--ac:#4F6F52}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1C1D1B;--sf:#262825;--ink:#EEEAE2;--mu:#9A968D;--ln:#3A3C38;--ac:#8FB596}}
+:root[data-theme="dark"]{--bg:#1C1D1B;--sf:#262825;--ink:#EEEAE2;--mu:#9A968D;--ln:#3A3C38;--ac:#8FB596}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;padding:18px}
+.w{max-width:1120px;margin:0 auto}
+h1{font-size:1.3rem;margin:0 0 2px}h2{font-size:1rem;margin:22px 0 8px}
+small,.mu{color:var(--mu);font-size:.8rem}
+button{font:inherit;cursor:pointer;border:1px solid var(--ln);background:var(--sf);color:var(--ink);border-radius:10px;padding:7px 12px}
+button:hover{border-color:var(--ac)}
+.pr{background:var(--ac);color:#fff;border-color:var(--ac)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+.tabs button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.nav{display:flex;gap:8px;align-items:center}.mo{font-weight:600;min-width:130px;text-align:center}
+.lg{display:flex;flex-wrap:wrap;gap:12px;font-size:.78rem;color:var(--mu);margin-bottom:10px}
+.lg i{display:inline-block;width:11px;height:11px;border-radius:4px;margin-right:5px;vertical-align:-1px}
+.sc{overflow-x:auto;border:1px solid var(--ln);border-radius:14px;background:var(--sf)}
+.g{display:grid;grid-template-columns:repeat(7,minmax(135px,1fr));min-width:945px}
+.dw{padding:8px 10px;font-size:.72rem;font-weight:600;color:var(--mu);text-transform:uppercase;border-bottom:1px solid var(--ln);background:var(--bg)}
+.c{min-height:120px;padding:6px;border-right:1px solid var(--ln);border-bottom:1px solid var(--ln);cursor:pointer}
+.c:nth-child(7n){border-right:none}.c:hover{background:var(--bg)}.c.off{background:var(--bg);opacity:.5;cursor:default}
+.n{font-size:.76rem;color:var(--mu);margin-bottom:4px;display:flex;justify-content:space-between}
+.td .n span:first-child{background:var(--ac);color:#fff;border-radius:99px;padding:0 7px}
+.ad{opacity:0}.c:hover .ad{opacity:.7}
+.dt{font-size:.68rem;line-height:1.25;border-left:3px solid var(--k);padding:1px 0 1px 5px;margin-bottom:4px;font-weight:600}
+.cd{border-radius:9px;padding:6px 8px;margin-bottom:5px;color:#2B2A28;font-size:.76rem;line-height:1.3;cursor:pointer}
+.cd b{display:block}.cd em{font-style:normal;font-size:.66rem;opacity:.75}
+.cd.lv{border:1.5px dashed rgba(0,0,0,.35)}.cd.dn{opacity:.55}.cd.dn b{text-decoration:line-through}
+table{width:100%;border-collapse:collapse;font-size:.82rem;min-width:760px}
+th{text-align:left;font-size:.72rem;text-transform:uppercase;color:var(--mu);padding:8px;border-bottom:1px solid var(--ln);background:var(--bg)}
+td{padding:7px 8px;border-bottom:1px solid var(--ln);vertical-align:top}
+tr.r{cursor:pointer}tr.r:hover td{background:var(--bg)}
+.tg{display:inline-block;border-radius:6px;padding:1px 7px;font-size:.72rem;color:#2B2A28}
+a{color:var(--ac)}
+.sm{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.sb{background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:10px}
+.sb b{display:inline-block;background:var(--ac);color:#fff;border-radius:7px;padding:0 8px;margin-right:6px}
+.sb textarea{margin-top:8px;min-height:110px}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+.pc{border-radius:12px;padding:10px;color:#2B2A28;font-size:.82rem}.pc strong{display:block;font-size:1.4rem}
+input,select,textarea{width:100%;font:inherit;padding:7px 9px;border-radius:9px;border:1px solid var(--ln);background:var(--bg);color:var(--ink)}
+td input,td select{padding:5px 7px}
+textarea{resize:vertical;min-height:60px}
+.bar{height:10px;border-radius:9px;background:var(--ln);overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--ac);width:0}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;align-items:center;justify-content:center;padding:14px;z-index:20}
+.ov.on{display:flex}
+.md{background:var(--sf);border-radius:16px;padding:18px;width:100%;max-width:460px;max-height:92vh;overflow:auto}
+.md h3{margin:0 0 6px}label{display:block;font-size:.74rem;color:var(--mu);margin:9px 0 3px}
+.rw{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.swt{display:flex;flex-wrap:wrap;gap:8px}.swt button{width:26px;height:26px;padding:0;border-radius:99px;border:2px solid transparent}.swt button.sel{border-color:var(--ink)}
+.ac2{display:flex;justify-content:space-between;gap:8px;margin-top:14px}.dg{color:#C0392B}
+</style>
+</head>
+<body>
+<div class="w">
+<h1>Saga Village Content Planner</h1>
+<small>Instagram 3x per minggu (post/reels, story digabung) · Live TikTok Selasa & Jumat</small>
+<div class="tabs" id="pg"><button data-p="kalender" class="on">Kalender & Jadwal</button><button data-p="branding">Tracking Branding (SMART)</button><button data-p="insight">Laporan Insight &amp; Performa</button></div>
+
+<div id="p1">
+<div class="top">
+<div class="tabs" id="vw" style="margin:0"><button data-v="cal" class="on">Kalender</button><button data-v="post">Tabel Post</button><button data-v="live">Tabel Live</button><button data-v="day">Hari Penting</button></div>
+<div class="nav"><button id="prev" aria-label="Bulan sebelumnya">‹</button><div class="mo" id="mo"></div><button id="next" aria-label="Bulan berikutnya">›</button><button class="pr" id="add">+ Tambah</button></div>
+</div>
+<div class="lg" id="lg"></div>
+<div id="vcal" class="sc"><div class="g" id="grid"></div></div>
+<div id="vtab" class="sc" style="display:none"><table id="tb"></table></div>
+<p class="mu" style="font-size:.8rem">Klik tanggal untuk menambah, klik kartu atau baris untuk mengubah. Data tersimpan otomatis di browser ini.</p>
+</div>
+
+<div id="p2" style="display:none"></div>
+<div id="p3" style="display:none"></div>
+</div>
+
+<div class="ov" id="ov"><div class="md">
+<h3 id="mt">Tambah</h3>
+<label>Jenis</label><select id="f-kind"><option value="post">Post / Reels</option><option value="live">Live TikTok</option><option value="day">Hari Penting</option></select>
+<label>Judul / topik</label><input id="f-title" placeholder="Ketik di sini">
+<div class="rw"><div><label>Tanggal</label><input type="date" id="f-date"></div>
+<div data-k="post"><label>Format</label><select id="f-format"><option>Reels</option><option>Carousel</option><option>Single Post</option></select></div>
+<div data-k="day"><label>Kategori</label><select id="f-cat"></select></div>
+<div data-k="post live"><label>Status</label><select id="f-status"></select></div></div>
+<div class="rw"><div data-k="post"><label>Tujuan funnel</label><select id="f-fun"><option>Awareness</option><option>Engagement</option><option>Conversion</option></select></div>
+<div data-k="post live"><label>Pilar branding</label><select id="f-bp"></select></div></div>
+<div data-k="post live"><label>Warna kartu</label><div class="swt" id="sw"></div></div>
+<label>Link (Canva, Drive, referensi, URL post)</label><input id="f-link" placeholder="https://">
+<div data-k="post"><label>Story pendamping (digabung dengan post ini)</label><textarea id="f-story"></textarea></div>
+<label>Catatan (visual, copywriting, tujuan)</label><textarea id="f-note"></textarea>
+<div class="ac2"><button class="dg" id="del">Hapus</button><div style="display:flex;gap:8px"><button id="cancel">Batal</button><button class="pr" id="save">Simpan</button></div></div>
+</div></div>
+
+<script>
+var KEY='saga-cal-v2',TK='saga-trk-v1';
+var COLORS=['#A8D5E2','#F7D58B','#B7DDB0','#F4B6A6','#C9B8E8','#F2B8D2','#D9D2C5','#9FC5A8'];
+var FUN={Awareness:'#A8D5E2',Engagement:'#F7D58B',Conversion:'#B7DDB0'};
+var BP=['Digital Detox & Family Connection','Eco-Living & Circular Economy','Nature First','Local Culture & Experiential'];
+var BPC=['#C9B8E8','#B7DDB0','#9FC5A8','#F7D58B'];
+var CAT={'Hari Raya':'#E07A5F','Keluarga':'#E58FB8','Perhotelan & Liburan':'#4F9DB5','Budaya Lokal':'#6FA37A'};
+var ST=['Belum Mulai','Proses','Review','Sudah Tayang'];
+var BLN=['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
+var HR=['Senin','Selasa','Rabu','Kamis','Jumat','Sabtu','Minggu'];
+function $(i){return document.getElementById(i)}
+function pad(n){return n<10?'0'+n:''+n}
+function iso(y,m,d){return y+'-'+pad(m+1)+'-'+pad(d)}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function url(u){u=(u||'').trim();return !u?'':(/^https?:\/\//i.test(u)?u:'https://'+u)}
+function hari(k){var p=k.split('-');return HR[(new Date(+p[0],+p[1]-1,+p[2]).getDay()+6)%7]}
+function addD(k,n){var p=k.split('-'),d=new Date(+p[0],+p[1]-1,+p[2]+n);return iso(d.getFullYear(),d.getMonth(),d.getDate())}
+var BLS=['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
+function fmtD(k){var p=k.split('-');return (+p[2])+' '+BLS[+p[1]-1]}
+function P(d,t,f,fu,bp,n,st){return {id:'p'+d,kind:'post',date:d,title:t,format:f,pilar:fu,bp:bp||'',status:'Belum Mulai',color:FUN[fu],note:n||'',story:st||'',link:'',cat:''}}
+var seed=[
+P('2026-12-15','#10 Perbandingan Resort Pods dan Villas','Reels','Engagement','','Copywriting: Choose Your Room. Tujuan: audiens memilih tipe kamar (villas atau pods).','#11 Lingkungan Saga Village (Pods, Villas, Gym, Restoran). Visual HD, ajak audiens liburan di Saga Village.'),
+P('2026-12-17','#14 Why Saga Village?','Carousel','Conversion','','Alasan menarik untuk berlibur. Tujuan: audiens mulai merencanakan liburan.'),
+P('2026-12-19','#16 Rate dari tamu Saga Village','Single Post','Engagement','','Pakai penilaian tamu dan background foto kamar berkualitas tinggi. Tujuan: membangun kepercayaan.'),
+P('2026-12-22','#19 Facilities & Wellness','Carousel','Conversion','','','#13 Saga Hotel: fasilitas yang dimiliki. Ajak audiens menyimpan sebagai panduan fasilitas.'),
+P('2026-12-24','#20 Guest Experience & Testimonial','Reels','Conversion'),
+P('2026-12-26','#21 Cinematic: A Day in the Life at Saga Village Hotel','Reels','Conversion'),
+P('2026-12-29','#22 Local Culture & Hidden Activities','Reels','Conversion',BP[3]),
+P('2026-12-31','#23 Ecotour & seashell class','Reels','Conversion',BP[3])];
+(function(){var d=new Date(2026,11,15),e=new Date(2027,0,31);while(d<=e){var w=d.getDay();if(w===2||w===5){var k=iso(d.getFullYear(),d.getMonth(),d.getDate());seed.push({id:'l'+k,kind:'live',date:k,title:'Live TikTok',format:'Live',pilar:'',bp:'',status:'Belum Mulai',color:'#F4B6A6',note:'',story:'',link:'',cat:''})}d.setDate(d.getDate()+1)}})();
+[['2026-12-13','Hari Nusantara','Budaya Lokal','Momen laut dan budaya nusantara, cocok untuk pilar Local Culture.'],
+['2026-12-21','Mulai libur sekolah Nataru','Perhotelan & Liburan','Perkiraan libur sekolah 21 Des sampai awal Januari, musim liburan keluarga.'],
+['2026-12-22','Hari Ibu','Keluarga','Momen kebersamaan keluarga, cocok untuk Family Connection.'],
+['2026-12-24','Cuti bersama Natal','Hari Raya','Awal long weekend Natal 24-27 Des.'],
+['2026-12-25','Hari Raya Natal','Hari Raya','Libur nasional.'],
+['2026-12-26','Long weekend Natal','Perhotelan & Liburan','Long weekend 24-27 Des, peluang booking weekend.'],
+['2026-12-31','Malam Tahun Baru','Hari Raya','Malam pergantian tahun.'],
+['2027-01-01','Tahun Baru 2027','Hari Raya','Libur nasional, long weekend 1-3 Jan.'],
+['2027-01-03','Perkiraan akhir libur sekolah Nataru','Perhotelan & Liburan','Perkiraan, cek kalender sekolah setempat.'],
+['2027-01-05','Isra Mikraj','Hari Raya','Libur nasional.'],
+['2027-02-06','Tahun Baru Imlek','Hari Raya','Libur nasional.'],
+['2027-02-14','Hari Kasih Sayang','Keluarga','Momen pasangan, cocok untuk paket dekorasi honeymoon atau anniversary.']
+].forEach(function(a,i){seed.push({id:'d'+i,kind:'day',date:a[0],title:a[1],format:'',pilar:'',bp:'',status:'',color:CAT[a[2]],note:a[3],story:'',link:'',cat:a[2]})});
+var items;try{var r=localStorage.getItem(KEY);items=r?JSON.parse(r):seed}catch(e){items=seed}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(items))}catch(e){}}
+var cur=new Date(2026,11,1),view='cal',editId=null,pick=COLORS[0],arm=false;
+
+function render(){
+ var y=cur.getFullYear(),m=cur.getMonth();$('mo').textContent=BLN[m]+' '+y;
+ $('lg').innerHTML=Object.keys(CAT).map(function(k){return '<span><i style="background:'+CAT[k]+'"></i>'+k+'</span>'}).join('')+'<span><i style="background:#F4B6A6;border:1px dashed #777"></i>Live TikTok</span>';
+ if(view==='cal'){$('vcal').style.display='';$('vtab').style.display='none';cal(y,m)}else{$('vcal').style.display='none';$('vtab').style.display='';tab()}
+}
+function cal(y,m){
+ var off=(new Date(y,m,1).getDay()+6)%7,dim=new Date(y,m+1,0).getDate(),tot=Math.ceil((off+dim)/7)*7,t=new Date(),ti=iso(t.getFullYear(),t.getMonth(),t.getDate());
+ var h=['Sen','Sel','Rab','Kam','Jum','Sab','Min'].map(function(d){return '<div class="dw">'+d+'</div>'}).join('');
+ for(var i=0;i<tot;i++){var d=i-off+1;if(d<1||d>dim){h+='<div class="c off"></div>';continue}
+  var k=iso(y,m,d),l=items.filter(function(p){return p.date===k}),s='';
+  l.filter(function(p){return p.kind==='day'}).forEach(function(p){s+='<div class="dt" style="--k:'+p.color+'" data-id="'+p.id+'">'+esc(p.title)+'</div>'});
+  l.filter(function(p){return p.kind!=='day'}).forEach(function(p){s+='<div class="cd'+(p.kind==='live'?' lv':'')+(p.status==='Sudah Tayang'?' dn':'')+'" style="background:'+p.color+'" data-id="'+p.id+'"><b>'+(p.kind==='live'?'● LIVE · ':'')+esc(p.title)+'</b><em>'+esc(p.format)+' · '+esc(p.status)+(p.story?' · +Story':'')+(p.link?' · link':'')+'</em></div>'});
+  h+='<div class="c'+(k===ti?' td':'')+'" data-date="'+k+'"><div class="n"><span>'+d+'</span><span class="ad">+</span></div>'+s+'</div>'}
+ $('grid').innerHTML=h;
+}
+function lk(p){return p.link?'<a href="'+esc(url(p.link))+'" target="_blank" rel="noopener">Buka</a>':'<span class="mu">-</span>'}
+function tag(t,c){return t?'<span class="tg" style="background:'+c+'">'+esc(t)+'</span>':''}
+function tab(){
+ var rows=items.filter(function(p){return p.kind===view}).sort(function(a,b){return a.date<b.date?-1:1});
+ var H={post:['Tanggal','Hari','Judul','Format','Pilar branding','Funnel','Status','Story pendamping','Link'],live:['Tanggal','Hari','Topik','Status','Pilar branding','Catatan','Link'],day:['Tanggal','Hari','Hari penting','Kategori','Catatan','Link']}[view];
+ var h='<tr>'+H.map(function(x){return '<th>'+x+'</th>'}).join('')+'</tr>';
+ rows.forEach(function(p){var c=[p.date,hari(p.date)];
+  if(view==='post')c=c.concat([esc(p.title),tag(p.format,p.color),esc(p.bp),esc(p.pilar),esc(p.status),esc(p.story),lk(p)]);
+  if(view==='live')c=c.concat([esc(p.title),esc(p.status),esc(p.bp),esc(p.note),lk(p)]);
+  if(view==='day')c=c.concat([esc(p.title),tag(p.cat,p.color),esc(p.note),lk(p)]);
+  h+='<tr class="r" data-id="'+p.id+'">'+c.map(function(x){return '<td>'+x+'</td>'}).join('')+'</tr>'});
+ $('tb').innerHTML=h;
+}
+function fill(){
+ $('f-status').innerHTML=ST.map(function(s){return '<option>'+s+'</option>'}).join('');
+ $('f-bp').innerHTML='<option value="">- belum ditentukan -</option>'+BP.map(function(s){return '<option>'+s+'</option>'}).join('');
+ $('f-cat').innerHTML=Object.keys(CAT).map(function(s){return '<option>'+s+'</option>'}).join('');
+}
+function kindUI(){var k=$('f-kind').value;document.querySelectorAll('[data-k]').forEach(function(e){e.style.display=e.getAttribute('data-k').split(' ').indexOf(k)>-1?'':'none'})}
+function sw(){$('sw').innerHTML=COLORS.map(function(c){return '<button type="button" data-c="'+c+'" style="background:'+c+'" class="'+(c===pick?'sel':'')+'" aria-label="Warna"></button>'}).join('')}
+function openM(id,date,kind){
+ editId=id;arm=false;$('del').textContent='Hapus';
+ var p=id?items.filter(function(x){return x.id===id})[0]:null;
+ $('mt').textContent=p?'Ubah':'Tambah';$('f-kind').value=p?p.kind:(kind||(view==='live'?'live':view==='day'?'day':'post'));
+ $('f-title').value=p?p.title:'';$('f-date').value=p?p.date:(date||iso(cur.getFullYear(),cur.getMonth(),1));
+ $('f-format').value=p&&p.format||'Reels';$('f-cat').value=p&&p.cat||'Hari Raya';$('f-status').value=p&&p.status||'Belum Mulai';
+ $('f-fun').value=p&&p.pilar||'Awareness';$('f-bp').value=p?p.bp:'';$('f-link').value=p?p.link:'';$('f-story').value=p?p.story:'';$('f-note').value=p?p.note:'';
+ pick=p?p.color:(FUN.Awareness);$('del').style.visibility=p?'visible':'hidden';
+ kindUI();sw();$('ov').classList.add('on');$('f-title').focus();
+}
+function closeM(){$('ov').classList.remove('on')}
+$('grid').addEventListener('click',function(e){var c=e.target.closest('[data-id]');if(c){openM(c.getAttribute('data-id'));return}var x=e.target.closest('.c');if(x&&x.getAttribute('data-date'))openM(null,x.getAttribute('data-date'))});
+$('tb').addEventListener('click',function(e){if(e.target.closest('a'))return;var r=e.target.closest('tr.r');if(r)openM(r.getAttribute('data-id'))});
+$('sw').addEventListener('click',function(e){var b=e.target.closest('button');if(b){pick=b.getAttribute('data-c');sw()}});
+$('f-kind').addEventListener('change',function(){kindUI();var k=$('f-kind').value;if(!editId)pick=k==='live'?'#F4B6A6':FUN[$('f-fun').value];sw()});
+$('f-fun').addEventListener('change',function(){if(!editId&&$('f-kind').value==='post'){pick=FUN[$('f-fun').value];sw()}});
+$('save').addEventListener('click',function(){
+ var k=$('f-kind').value,o={kind:k,title:$('f-title').value.trim()||(k==='live'?'Live TikTok':''),date:$('f-date').value,format:k==='post'?$('f-format').value:(k==='live'?'Live':''),pilar:k==='post'?$('f-fun').value:'',bp:k==='day'?'':$('f-bp').value,status:k==='day'?'':$('f-status').value,color:k==='day'?CAT[$('f-cat').value]:pick,cat:k==='day'?$('f-cat').value:'',link:url($('f-link').value),story:k==='post'?$('f-story').value:'',note:$('f-note').value};
+ if(!o.date)return;
+ if(editId)items=items.map(function(p){return p.id===editId?Object.assign({},p,o):p});else{o.id='n'+Date.now();items.push(o)}
+ var d=o.date.split('-');cur=new Date(+d[0],+d[1]-1,1);save();closeM();render();
+});
+$('del').addEventListener('click',function(){if(!arm){arm=true;$('del').textContent='Yakin hapus?';return}items=items.filter(function(p){return p.id!==editId});save();closeM();render()});
+$('cancel').addEventListener('click',closeM);
+$('ov').addEventListener('click',function(e){if(e.target===$('ov'))closeM()});
+$('prev').addEventListener('click',function(){cur=new Date(cur.getFullYear(),cur.getMonth()-1,1);render()});
+$('next').addEventListener('click',function(){cur=new Date(cur.getFullYear(),cur.getMonth()+1,1);render()});
+$('add').addEventListener('click',function(){openM(null)});
+$('vw').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;view=b.getAttribute('data-v');[].forEach.call($('vw').children,function(x){x.className=x===b?'on':''});$('prev').parentNode.style.visibility=view==='cal'?'visible':'visible';render()});
+
+/* ===== Tracking branding ===== */
+var TR;
+function seedTr(){var w=[];for(var i=0;i<9;i++)w.push({d:addD('2026-11-02',7*i),reach:'',imp:'',link:''});
+ function T(t,a,dl){return {t:t,a:a,bp:'',dl:dl||'',st:'Belum Mulai',link:'',note:''}}
+ return {smart:{S:'Membangun positioning brand SagaVillage Hotel agar lebih dikenal melalui 4 keyword/SEO:\n1. Digital Detox & Family Connection\n2. Eco-Living & Circular Economy\n3. Nature First\n4. Local Culture & Experiential',M:'Diukur melalui peningkatan reach & impression 25% dari konten yang sesuai dengan 4 pilar positioning.',A:'Instagram: 3x per minggu (post/reels), story digabung dengan post. TikTok: 1 video per hari dan live 2x per minggu (Selasa & Jumat).',R:'',T:'November - Desember 2026'},
+ base:{reach:'',imp:''},weeks:w,
+ tasks:[T('Finalisasi 4 keyword/pilar sebagai acuan semua konten','S'),T('Catat baseline reach & impression sebelum kampanye','M'),T('Posting Instagram 3x/minggu (post/reels) sesuai kalender','A'),T('TikTok: 1 video per hari','A'),T('Live TikTok Selasa & Jumat','A'),T('Isi alasan Relevant (kenapa target ini penting untuk Saga Village)','R'),T('Evaluasi hasil vs target +25% di akhir Desember','T','2026-12-31')]}}
+try{var rt=localStorage.getItem(TK);TR=rt?JSON.parse(rt):seedTr()}catch(e){TR=seedTr()}
+TR.weeks.forEach(function(w,i){if(!w.d)w.d=addD('2026-11-02',7*i)});
+function saveT(){try{localStorage.setItem(TK,JSON.stringify(TR))}catch(e){}}
+var SL={S:'Specific',M:'Measurable',A:'Attainable',R:'Relevant',T:'Time Based'};
+function opt(list,v,blank){return (blank?'<option value="">'+blank+'</option>':'')+list.map(function(x){return '<option'+(x===v?' selected':'')+'>'+esc(x)+'</option>'}).join('')}
+function trk(){
+ var h='<h2>SMART Method</h2><div class="sm">'+Object.keys(SL).map(function(k){return '<div class="sb"><b>'+k+'</b>'+SL[k]+'<textarea data-a="s" data-f="'+k+'" placeholder="Ketik di sini">'+esc(TR.smart[k])+'</textarea></div>'}).join('')+'</div>';
+ h+='<h2>Konten per pilar branding</h2><div class="kp">'+BP.map(function(b,i){var l=items.filter(function(p){return p.kind!=='day'&&p.bp===b});var d=l.filter(function(p){return p.status==='Sudah Tayang'}).length;return '<div class="pc" style="background:'+BPC[i]+'"><strong>'+l.length+'</strong>'+esc(b)+'<br><small style="color:#2B2A28">'+d+' sudah tayang</small></div>'}).join('')+'</div><small>Angka dihitung otomatis dari kalender. Pilih Pilar branding saat menambah atau mengubah konten.</small>';
+ h+='<h2>Target reach & impression (+25%)</h2><div class="kp"><div><label class="mu">Baseline reach</label><input type="number" min="0" data-a="b" data-f="reach" value="'+esc(TR.base.reach)+'"></div><div><label class="mu">Baseline impression</label><input type="number" min="0" data-a="b" data-f="imp" value="'+esc(TR.base.imp)+'"></div><div class="sb"><small>Target reach</small><div id="tr1"></div><small>Target impression</small><div id="tr2"></div></div><div class="sb"><small>Pencapaian reach terakhir</small><div id="tr3">-</div><div class="bar"><i id="tbar"></i></div></div></div>';
+ h+='<div class="sc" style="margin-top:10px"><table><tr><th>Minggu / tanggal mulai</th><th>Reach</th><th>Impression</th><th>Reach vs baseline</th><th>Impression vs baseline</th><th>Link laporan</th><th></th></tr>'+TR.weeks.map(function(w,i){return '<tr><td><input type="date" data-a="w" data-i="'+i+'" data-f="d" value="'+esc(w.d)+'"><small>Minggu '+(i+1)+'</small></td><td><input type="number" min="0" data-a="w" data-i="'+i+'" data-f="reach" value="'+esc(w.reach)+'"></td><td><input type="number" min="0" data-a="w" data-i="'+i+'" data-f="imp" value="'+esc(w.imp)+'"></td><td id="gr'+i+'">-</td><td id="gi'+i+'">-</td><td><input data-a="w" data-i="'+i+'" data-f="link" placeholder="https://" value="'+esc(w.link)+'"><span id="lw'+i+'"></span></td><td><button data-delw="'+i+'" aria-label="Hapus minggu">×</button></td></tr>'}).join('')+'</table></div><p><button class="pr" id="addW">+ Tambah minggu / tanggal</button></p>';
+ h+='<h2>Tracking tugas project</h2><div class="sc"><table><tr><th>Tugas</th><th>Aspek SMART</th><th>Pilar branding</th><th>Deadline</th><th>Status</th><th>Link</th><th>Catatan</th><th></th></tr>'+TR.tasks.map(function(t,i){return '<tr><td><input data-a="t" data-i="'+i+'" data-f="t" value="'+esc(t.t)+'"></td><td><select data-a="t" data-i="'+i+'" data-f="a">'+Object.keys(SL).map(function(k){return '<option value="'+k+'"'+(k===t.a?' selected':'')+'>'+SL[k]+'</option>'}).join('')+'</select></td><td><select data-a="t" data-i="'+i+'" data-f="bp">'+opt(BP,t.bp,'-')+'</select></td><td><input type="date" data-a="t" data-i="'+i+'" data-f="dl" value="'+esc(t.dl)+'"></td><td><select data-a="t" data-i="'+i+'" data-f="st">'+opt(ST,t.st)+'</select></td><td><input data-a="t" data-i="'+i+'" data-f="link" placeholder="https://" value="'+esc(t.link)+'"><span id="lt'+i+'"></span></td><td><input data-a="t" data-i="'+i+'" data-f="note" value="'+esc(t.note)+'"></td><td><button data-del="'+i+'" aria-label="Hapus tugas">×</button></td></tr>'}).join('')+'</table></div><p><button class="pr" id="addT">+ Tambah tugas</button></p>';
+ $('p2').innerHTML=h;kpi();
+}
+function kpi(){
+ var br=parseFloat(TR.base.reach),bi=parseFloat(TR.base.imp),last=null;
+ $('tr1').textContent=br>0?Math.round(br*1.25).toLocaleString('id-ID'):'isi baseline';$('tr2').textContent=bi>0?Math.round(bi*1.25).toLocaleString('id-ID'):'isi baseline';
+ TR.weeks.forEach(function(w,i){var r=parseFloat(w.reach),m=parseFloat(w.imp);
+  $('gr'+i).textContent=br>0&&!isNaN(r)?((r/br-1)*100).toFixed(1)+'%':'-';if(br>0&&!isNaN(r))last=r;
+  $('gi'+i).textContent=bi>0&&!isNaN(m)?((m/bi-1)*100).toFixed(1)+'%':'-';
+  $('lw'+i).innerHTML=w.link?'<a href="'+esc(url(w.link))+'" target="_blank" rel="noopener">Buka</a>':''});
+ TR.tasks.forEach(function(t,i){var e=$('lt'+i);if(e)e.innerHTML=t.link?'<a href="'+esc(url(t.link))+'" target="_blank" rel="noopener">Buka</a>':''});
+ var pc=last!=null&&br>0?Math.min(100,Math.round(last/(br*1.25)*100)):0;
+ $('tr3').textContent=last!=null?last.toLocaleString('id-ID')+' ('+pc+'% dari target)':'-';$('tbar').style.width=pc+'%';
+}
+function onEdit(e){var t=e.target,a=t.getAttribute('data-a');if(!a)return;var f=t.getAttribute('data-f'),i=t.getAttribute('data-i');
+ if(a==='s')TR.smart[f]=t.value;if(a==='b')TR.base[f]=t.value;if(a==='w')TR.weeks[i][f]=t.value;if(a==='t')TR.tasks[i][f]=t.value;saveT();if(a!=='s')kpi()}
+$('p2').addEventListener('input',onEdit);$('p2').addEventListener('change',onEdit);
+$('p2').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+ if(b.id==='addW'){var l=TR.weeks.length?TR.weeks[TR.weeks.length-1].d:'2026-11-02';TR.weeks.push({d:TR.weeks.length?addD(l,7):l,reach:'',imp:'',link:''});saveT();trk();return}if(b.hasAttribute('data-delw')){TR.weeks.splice(+b.getAttribute('data-delw'),1);saveT();trk();return}if(b.id==='addT'){TR.tasks.push({t:'',a:'A',bp:'',dl:'',st:'Belum Mulai',link:'',note:''});saveT();trk()}
+ if(b.hasAttribute('data-del')){TR.tasks.splice(+b.getAttribute('data-del'),1);saveT();trk()}});
+
+/* ===== Insight ===== */
+var IK='saga-ins-v1',IS,IV={sec:'ig',per:'w',pf:'all'},NUMF=['reach','imp','like','com','shr','sav','clk','bkg'];
+try{var ri=localStorage.getItem(IK);IS=ri?JSON.parse(ri):{rows:[]}}catch(e){IS={rows:[]}}
+function saveI(){try{localStorage.setItem(IK,JSON.stringify(IS))}catch(e){}}
+function nv(x){var n=parseFloat(x);return isNaN(n)?0:n}
+function eng(r){return nv(r.like)+nv(r.com)+nv(r.shr)+nv(r.sav)}
+function cvt(r){return nv(r.clk)+nv(r.bkg)}
+function nf(n){return n.toLocaleString('id-ID',{maximumFractionDigits:1})}
+function pct(a,b){return b>0?(a/b*100).toFixed(2)+'%':'-'}
+function filled(r){return !!r.date&&NUMF.some(function(f){return r[f]!==''&&r[f]!=null})}
+function agg(l){var a={n:l.length,reach:0,imp:0,eng:0,cv:0};l.forEach(function(r){a.reach+=nv(r.reach);a.imp+=nv(r.imp);a.eng+=eng(r);a.cv+=cvt(r)});return a}
+function weekKey(k){var p=k.split('-'),d=new Date(+p[0],+p[1]-1,+p[2]);return addD(k,-((d.getDay()+6)%7))}
+function perKey(k){return IV.per==='w'?weekKey(k):IV.per==='m'?k.slice(0,7):k.slice(0,4)}
+function perLabel(k){if(IV.per==='w')return 'Minggu '+fmtD(k);if(IV.per==='m'){var p=k.split('-');return BLN[+p[1]-1]+' '+p[0]}return 'Tahun '+k}
+function mkRow(plat,o){var t=new Date(),r={id:'r'+Date.now()+Math.floor(Math.random()*9999),plat:plat,date:iso(t.getFullYear(),t.getMonth(),t.getDate()),title:'',fmt:'',reach:'',imp:'',like:'',com:'',shr:'',sav:'',clk:'',bkg:'',dur:'',peak:'',link:'',src:''};for(var k in o)r[k]=o[k];return r}
+function chips(id,list,cur,attr){$(id).innerHTML=list.map(function(x){return '<button '+attr+'="'+x[0]+'" class="'+(x[0]===cur?'on':'')+'">'+x[1]+'</button>'}).join('')}
+function insChips(){
+ chips('ipf',[['all','Semua platform'],['ig','Instagram'],['tt','TikTok'],['live','Live TikTok']],IV.pf,'data-pf');
+ chips('ipe',[['w','Per minggu'],['m','Per bulan'],['y','Per tahun']],IV.per,'data-pe');
+ chips('isc',[['ig','Instagram'],['tt','TikTok'],['live','Live TikTok']],IV.sec,'data-sc');
+}
+function ins(){
+ $('p3').innerHTML='<h2>Ringkasan performa</h2><div class="tabs" id="ipf"></div><div class="tabs" id="ipe"></div><div class="kp" id="isum"></div><div class="sc" style="margin-top:10px"><table id="iper"></table></div><small>Rumus: Awareness = reach dan impression. Engagement = like + komentar + share + save, engagement rate = interaksi dibagi reach. Conversion = klik link/WA + booking/inquiry, conversion rate = aksi dibagi reach. Hanya baris yang sudah diisi angkanya yang dihitung.</small><h2>Laporan insight per konten / live</h2><div class="tabs" id="isc"></div><div id="itab"></div>';
+ insChips();insTab();insCalc();
+}
+function insCalc(){
+ var l=IS.rows.filter(function(r){return filled(r)&&(IV.pf==='all'||r.plat===IV.pf)}),t=agg(l),n=t.n||1,has=l.length>0;
+ function card(c,h,a,b){return '<div class="pc" style="background:'+c+'"><small style="color:#2B2A28">'+h+'</small><strong>'+a+'</strong>'+b+'</div>'}
+ $('isum').innerHTML=card('#A8D5E2','Awareness · total reach',has?nf(t.reach):'-','Impression: '+(has?nf(t.imp):'-')+'<br>Rata-rata reach/konten: '+(has?nf(t.reach/n):'-'))
+ +card('#F7D58B','Engagement · total interaksi',has?nf(t.eng):'-','Engagement rate: '+pct(t.eng,t.reach)+'<br>Rata-rata interaksi/konten: '+(has?nf(t.eng/n):'-'))
+ +card('#B7DDB0','Conversion · total aksi',has?nf(t.cv):'-','Conversion rate: '+pct(t.cv,t.reach)+'<br>Rata-rata aksi/konten: '+(has?nf(t.cv/n):'-'))
+ +card('#C9B8E8','Konten / live terhitung',nf(t.n),'dari baris yang sudah diisi');
+ var g={};l.forEach(function(r){var k=perKey(r.date);(g[k]=g[k]||[]).push(r)});
+ var ks=Object.keys(g).sort();
+ function row(lab,a,rates,b){return '<tr'+(b?' style="font-weight:600"':'')+'><td>'+lab+'</td><td>'+nf(a.n)+'</td><td>'+nf(a.reach)+'</td><td>'+nf(a.imp)+'</td><td>'+nf(a.eng)+'</td><td>'+(rates?pct(a.eng,a.reach):'')+'</td><td>'+nf(a.cv)+'</td><td>'+(rates?pct(a.cv,a.reach):'')+'</td></tr>'}
+ var h='<tr><th>Periode</th><th>Konten</th><th>Reach</th><th>Impression</th><th>Interaksi</th><th>Engagement rate</th><th>Aksi konversi</th><th>Conversion rate</th></tr>';
+ if(!ks.length)h+='<tr><td colspan="8" class="mu">Belum ada data. Isi angka insight di tabel bawah, lalu total dan rata-rata muncul di sini.</td></tr>';
+ else{ks.forEach(function(k){h+=row(perLabel(k),agg(g[k]),true)});var p=ks.length;
+  h+=row('Total',t,true,true)+row('Rata-rata per '+{w:'minggu',m:'bulan',y:'tahun'}[IV.per],{n:t.n/p,reach:t.reach/p,imp:t.imp/p,eng:t.eng/p,cv:t.cv/p},false,true)+row('Rata-rata per konten',{n:1,reach:t.reach/n,imp:t.imp/n,eng:t.eng/n,cv:t.cv/n},false,true)}
+ $('iper').innerHTML=h;
+ IS.rows.forEach(function(r){var a=$('er'+r.id);if(!a)return;a.textContent=pct(eng(r),nv(r.reach));$('cv'+r.id).textContent=pct(cvt(r),nv(r.reach));var k=$('lk'+r.id);if(k)k.innerHTML=r.link?'<a href="'+esc(url(r.link))+'" target="_blank" rel="noopener">Buka</a>':''});
+}
+function insTab(){
+ var s=IV.sec,rows=IS.rows.filter(function(r){return r.plat===s});
+ var cols=s==='live'?[['date','Tanggal','date'],['title','Topik live','text'],['dur','Durasi (menit)','number'],['peak','Peak viewers','number'],['reach','Penonton unik (reach)','number'],['imp','Total views (impression)','number'],['like','Like','number'],['com','Komentar','number'],['shr','Share','number'],['clk','Klik link/WA','number'],['bkg','Booking/inquiry','number'],['link','Link laporan','text']]
+ :[['date','Tanggal','date'],['title','Judul konten','text'],['fmt','Format','text'],['reach','Reach','number'],['imp','Impression / views','number'],['like','Like','number'],['com','Komentar','number'],['shr','Share','number'],['sav','Save','number'],['clk','Klik link/WA','number'],['bkg','Booking/inquiry','number'],['link','Link laporan','text']];
+ var h='<div class="sc"><table style="min-width:1400px"><tr>'+cols.map(function(c){return '<th>'+c[1]+'</th>'}).join('')+'<th>ER</th><th>CVR</th><th></th></tr>';
+ rows.forEach(function(r){h+='<tr>'+cols.map(function(c){var w=c[0]==='title'||c[0]==='link'?'170px':c[2]==='date'?'140px':'85px';return '<td><input type="'+c[2]+'"'+(c[2]==='number'?' min="0"':'')+' style="min-width:'+w+'" data-rid="'+r.id+'" data-f="'+c[0]+'" value="'+esc(r[c[0]])+'"'+(c[0]==='link'?' placeholder="https://"':'')+'>'+(c[0]==='link'?'<span id="lk'+r.id+'"></span>':'')+'</td>'}).join('')+'<td id="er'+r.id+'"></td><td id="cv'+r.id+'"></td><td><button data-delr="'+r.id+'" aria-label="Hapus baris">×</button></td></tr>'});
+ if(!rows.length)h+='<tr><td colspan="15" class="mu">Belum ada baris. Klik tambah baris.</td></tr>';
+ h+='</table></div><p><button class="pr" id="addR">+ Tambah baris</button> '+(s!=='tt'?'<button id="pullR">Ambil dari kalender (status Sudah Tayang)</button> ':'')+'<span class="mu" id="imsg"></span></p>';
+ $('itab').innerHTML=h;
+}
+$('p3').addEventListener('input',function(e){var t=e.target,id=t.getAttribute('data-rid');if(!id)return;var r=IS.rows.filter(function(x){return x.id===id})[0];if(!r)return;r[t.getAttribute('data-f')]=t.value;saveI();insCalc()});
+$('p3').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+ if(b.hasAttribute('data-pf')){IV.pf=b.getAttribute('data-pf');insChips();insCalc();return}
+ if(b.hasAttribute('data-pe')){IV.per=b.getAttribute('data-pe');insChips();insCalc();return}
+ if(b.hasAttribute('data-sc')){IV.sec=b.getAttribute('data-sc');insChips();insTab();insCalc();return}
+ if(b.id==='addR'){IS.rows.push(mkRow(IV.sec,{}));saveI();insTab();insCalc();return}
+ if(b.hasAttribute('data-delr')){var id=b.getAttribute('data-delr');IS.rows=IS.rows.filter(function(r){return r.id!==id});saveI();insTab();insCalc();return}
+ if(b.id==='pullR'){var kd=IV.sec==='live'?'live':'post',c=0;items.forEach(function(p){if(p.kind===kd&&p.status==='Sudah Tayang'&&!IS.rows.some(function(r){return r.src===p.id})){IS.rows.push(mkRow(IV.sec,{date:p.date,title:p.title,fmt:p.format,link:p.link,src:p.id}));c++}});saveI();insTab();insCalc();$('imsg').textContent=c?c+' baris ditambahkan.':'Tidak ada konten berstatus Sudah Tayang yang belum masuk.'}
+});
+
+/* ===== halaman ===== */
+function page(){var h=(location.hash||'').replace('#','');if(h!=='branding'&&h!=='insight')h='kalender';
+ $('p1').style.display=h==='kalender'?'':'none';$('p2').style.display=h==='branding'?'':'none';$('p3').style.display=h==='insight'?'':'none';
+ [].forEach.call($('pg').children,function(b){b.className=b.getAttribute('data-p')===h?'on':''});
+ if(h==='branding')trk();else if(h==='insight')ins();else render()}
+$('pg').addEventListener('click',function(e){var b=e.target.closest('button');if(b)location.hash=b.getAttribute('data-p')});
+window.addEventListener('hashchange',page);
+fill();page();
+</script>
+</body>
+</html>
